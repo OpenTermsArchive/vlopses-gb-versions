@@ -2352,8 +2352,6 @@ iPad App Help
 
 Facebook Lite App Help
 
-More
-
 What happens to removed content?
 
 How do I appeal content removal?

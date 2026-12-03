@@ -1060,7 +1060,7 @@ The following sections define the Subject API Services. For completeness, these 
         
     *   The `search.list` method's [`safeSearch`](https://developers.google.com/youtube/v3/docs/search/list#safeSearch) parameter and its values.
         
-    *   The `video` resource's [`status.publishAt`](https://developers.google.com/youtube/v3/docs/videos#status.publishAt) property.
+    *   The `video` resource's [`status.publishAt`](https://developers.google.com/youtube/data/reference/rest/v3/videos#Video.FIELDS.status) property.
         
 
 ### YouTube IFrame Player API

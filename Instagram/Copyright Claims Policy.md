@@ -124,7 +124,7 @@ About content protection on Instagram
 Reporting copyright infringement on Instagram
 ---------------------------------------------
 
-Report copyright infringement on Instagram or Threads
+How to report copyright infringement on Instagram or Threads
 
 What to consider before submitting an intellectual property infringement report to Instagram or Threads
 
@@ -756,7 +756,7 @@ Learn more about [copyright and what copyright laws protect.](https://help.insta
 Related articles
 ----------------
 
-[Report copyright infringement on Instagram or Threads](https://help.instagram.com/277982542336146/?helpref=related_articles)
+[How to report copyright infringement on Instagram or Threads](https://help.instagram.com/277982542336146/?helpref=related_articles)
 
 [How to report potential copyright violations on Instagram or Threads](https://help.instagram.com/144663955711336/?helpref=related_articles)
 
@@ -768,7 +768,7 @@ Related articles
 
 Related articles
 
-[Report copyright infringement on Instagram or Threads
+[How to report copyright infringement on Instagram or Threads
 
 * * *](https://help.instagram.com/277982542336146/?helpref=related_articles)
 
@@ -992,8 +992,8 @@ Resolve issues, make changes and get support in real time
 *   [Privacy and reporting](https://help.instagram.com/1417489251945243/?helpref=breadcrumb)
 *   [Report content on Instagram](https://help.instagram.com/2922067214679225/?helpref=breadcrumb)
 
-Report copyright infringement on Instagram or Threads
-=====================================================
+How to report copyright infringement on Instagram or Threads
+============================================================
 
 Copy link
 
@@ -1016,20 +1016,20 @@ If you believe content on Instagram or Threads is infringing your copyright, you
 **Note:**
 
 *   Only the copyright owner or their authorised representative may file a report of copyright infringement. If you believe that something on Instagram or Threads infringes someone else's trademark, you may want to let the rights owner know.
-*   We regularly provide the rights owner's name, your email address and the details of your report to the person who posted the content that you are reporting. In the case that you are an authorised representative submitting a report, we provide the name of the organisation or client that owns the right in question. For this reason, you may wish to provide a valid generic business or professional email address.
+*   We regularly provide the rights owner's name, your email address and the details of your report to the person who posted the content that you are reporting. If you are an authorised representative submitting a report, we provide the name of the organisation or client that owns the right in question. For this reason, you may wish to provide a valid generic business or professional email address.
 
 Related articles
 ----------------
 
 [What happens when you submit a copyright report to Instagram or Threads](https://help.instagram.com/746718085394495/?helpref=related_articles)
 
-[Report intellectual property infringement on Threads](https://help.instagram.com/1055435822080964/?helpref=related_articles)
-
 [How to report potential copyright violations on Instagram or Threads](https://help.instagram.com/144663955711336/?helpref=related_articles)
 
-[How to report trademark infringement on Instagram or Threads](https://help.instagram.com/1921828231475726/?helpref=related_articles)
+[Report intellectual property infringement on Threads](https://help.instagram.com/1055435822080964/?helpref=related_articles)
 
 [Information that you need to include in a copyright report to Instagram or Threads](https://help.instagram.com/454257084652404/?helpref=related_articles)
+
+[How to report trademark infringement on Instagram or Threads](https://help.instagram.com/1921828231475726/?helpref=related_articles)
 
 Related articles
 
@@ -1037,19 +1037,19 @@ Related articles
 
 * * *](https://help.instagram.com/746718085394495/?helpref=related_articles)
 
-[Report intellectual property infringement on Threads
-
-* * *](https://help.instagram.com/1055435822080964/?helpref=related_articles)
-
 [How to report potential copyright violations on Instagram or Threads
 
 * * *](https://help.instagram.com/144663955711336/?helpref=related_articles)
 
-[How to report trademark infringement on Instagram or Threads
+[Report intellectual property infringement on Threads
 
-* * *](https://help.instagram.com/1921828231475726/?helpref=related_articles)
+* * *](https://help.instagram.com/1055435822080964/?helpref=related_articles)
 
-[Information that you need to include in a copyright report to Instagram or Threads](https://help.instagram.com/454257084652404/?helpref=related_articles)
+[Information that you need to include in a copyright report to Instagram or Threads
+
+* * *](https://help.instagram.com/454257084652404/?helpref=related_articles)
+
+[How to report trademark infringement on Instagram or Threads](https://help.instagram.com/1921828231475726/?helpref=related_articles)
 
 Other ways to get help
 ----------------------
@@ -1104,7 +1104,7 @@ Related articles
 
 [What happens when you submit a copyright report to Instagram or Threads](https://help.instagram.com/746718085394495/?helpref=related_articles)
 
-[Report copyright infringement on Instagram or Threads](https://help.instagram.com/277982542336146/?helpref=related_articles)
+[How to report copyright infringement on Instagram or Threads](https://help.instagram.com/277982542336146/?helpref=related_articles)
 
 Related articles
 
@@ -1124,7 +1124,7 @@ Related articles
 
 * * *](https://help.instagram.com/746718085394495/?helpref=related_articles)
 
-[Report copyright infringement on Instagram or Threads](https://help.instagram.com/277982542336146/?helpref=related_articles)
+[How to report copyright infringement on Instagram or Threads](https://help.instagram.com/277982542336146/?helpref=related_articles)
 
 Other ways to get help
 ----------------------
@@ -1159,7 +1159,7 @@ Related articles
 
 [What happens when you submit a trademark report to Instagram or Threads](https://help.instagram.com/843303212369793/?helpref=related_articles)
 
-[Report copyright infringement on Instagram or Threads](https://help.instagram.com/277982542336146/?helpref=related_articles)
+[How to report copyright infringement on Instagram or Threads](https://help.instagram.com/277982542336146/?helpref=related_articles)
 
 [Retract an intellectual property report that you've submitted to Instagram or Threads](https://help.instagram.com/275268756304020/?helpref=related_articles)
 
@@ -1177,7 +1177,7 @@ Related articles
 
 * * *](https://help.instagram.com/843303212369793/?helpref=related_articles)
 
-[Report copyright infringement on Instagram or Threads
+[How to report copyright infringement on Instagram or Threads
 
 * * *](https://help.instagram.com/277982542336146/?helpref=related_articles)
 
@@ -1225,7 +1225,7 @@ Related articles
 
 [How Instagram and Threads process United States Digital Millennium Copyright Act (DMCA) counter-notifications](https://help.instagram.com/697328657009330/?helpref=related_articles)
 
-[Report copyright infringement on Instagram or Threads](https://help.instagram.com/277982542336146/?helpref=related_articles)
+[How to report copyright infringement on Instagram or Threads](https://help.instagram.com/277982542336146/?helpref=related_articles)
 
 [How dispute settlement bodies work in the EU for Instagram and Threads](https://help.instagram.com/1399805013976109/?helpref=related_articles)
 
@@ -1239,7 +1239,7 @@ Related articles
 
 * * *](https://help.instagram.com/697328657009330/?helpref=related_articles)
 
-[Report copyright infringement on Instagram or Threads
+[How to report copyright infringement on Instagram or Threads
 
 * * *](https://help.instagram.com/277982542336146/?helpref=related_articles)
 
@@ -1300,7 +1300,7 @@ Related articles
 
 [Information that you need to include in a trademark report on Instagram or Threads](https://help.instagram.com/364771763628260/?helpref=related_articles)
 
-[Report copyright infringement on Instagram or Threads](https://help.instagram.com/277982542336146/?helpref=related_articles)
+[How to report copyright infringement on Instagram or Threads](https://help.instagram.com/277982542336146/?helpref=related_articles)
 
 [How to report potential copyright violations on Instagram or Threads](https://help.instagram.com/144663955711336/?helpref=related_articles)
 
@@ -1316,7 +1316,7 @@ Related articles
 
 * * *](https://help.instagram.com/364771763628260/?helpref=related_articles)
 
-[Report copyright infringement on Instagram or Threads
+[How to report copyright infringement on Instagram or Threads
 
 * * *](https://help.instagram.com/277982542336146/?helpref=related_articles)
 
@@ -1370,7 +1370,7 @@ Related articles
 
 [Instagram or Threads removed content as a result of your trademark report. What information is sent to the person who posted that content](https://help.instagram.com/576171622509150/?helpref=related_articles)
 
-[Report copyright infringement on Instagram or Threads](https://help.instagram.com/277982542336146/?helpref=related_articles)
+[How to report copyright infringement on Instagram or Threads](https://help.instagram.com/277982542336146/?helpref=related_articles)
 
 [How to appeal the removal of content on Instagram or Threads for copyright reasons](https://help.instagram.com/1417735471763678/?helpref=related_articles)
 
@@ -1386,7 +1386,7 @@ Related articles
 
 * * *](https://help.instagram.com/576171622509150/?helpref=related_articles)
 
-[Report copyright infringement on Instagram or Threads
+[How to report copyright infringement on Instagram or Threads
 
 * * *](https://help.instagram.com/277982542336146/?helpref=related_articles)
 
@@ -1455,7 +1455,7 @@ Related articles
 
 [Information that you need to include in a copyright report to Instagram or Threads](https://help.instagram.com/454257084652404/?helpref=related_articles)
 
-[Report copyright infringement on Instagram or Threads](https://help.instagram.com/277982542336146/?helpref=related_articles)
+[How to report copyright infringement on Instagram or Threads](https://help.instagram.com/277982542336146/?helpref=related_articles)
 
 [How to report potential copyright violations on Instagram or Threads](https://help.instagram.com/144663955711336/?helpref=related_articles)
 
@@ -1471,7 +1471,7 @@ Related articles
 
 * * *](https://help.instagram.com/454257084652404/?helpref=related_articles)
 
-[Report copyright infringement on Instagram or Threads
+[How to report copyright infringement on Instagram or Threads
 
 * * *](https://help.instagram.com/277982542336146/?helpref=related_articles)
 
@@ -2288,7 +2288,7 @@ Related articles
 
 [Report intellectual property infringement on Threads](https://help.instagram.com/1055435822080964/?helpref=related_articles)
 
-[Report copyright infringement on Instagram or Threads](https://help.instagram.com/277982542336146/?helpref=related_articles)
+[How to report copyright infringement on Instagram or Threads](https://help.instagram.com/277982542336146/?helpref=related_articles)
 
 [Information that you need to include in a trademark report on Instagram or Threads](https://help.instagram.com/364771763628260/?helpref=related_articles)
 
@@ -2304,7 +2304,7 @@ Related articles
 
 * * *](https://help.instagram.com/1055435822080964/?helpref=related_articles)
 
-[Report copyright infringement on Instagram or Threads
+[How to report copyright infringement on Instagram or Threads
 
 * * *](https://help.instagram.com/277982542336146/?helpref=related_articles)
 
@@ -2347,7 +2347,7 @@ Related articles
 
 [What happens when you submit a trademark report to Instagram or Threads](https://help.instagram.com/843303212369793/?helpref=related_articles)
 
-[Report copyright infringement on Instagram or Threads](https://help.instagram.com/277982542336146/?helpref=related_articles)
+[How to report copyright infringement on Instagram or Threads](https://help.instagram.com/277982542336146/?helpref=related_articles)
 
 [Retract an intellectual property report that you've submitted to Instagram or Threads](https://help.instagram.com/275268756304020/?helpref=related_articles)
 
@@ -2365,7 +2365,7 @@ Related articles
 
 * * *](https://help.instagram.com/843303212369793/?helpref=related_articles)
 
-[Report copyright infringement on Instagram or Threads
+[How to report copyright infringement on Instagram or Threads
 
 * * *](https://help.instagram.com/277982542336146/?helpref=related_articles)
 
@@ -2477,7 +2477,7 @@ Related articles
 
 [Information that you need to include in a trademark report on Instagram or Threads](https://help.instagram.com/364771763628260/?helpref=related_articles)
 
-[Report copyright infringement on Instagram or Threads](https://help.instagram.com/277982542336146/?helpref=related_articles)
+[How to report copyright infringement on Instagram or Threads](https://help.instagram.com/277982542336146/?helpref=related_articles)
 
 [How to report potential copyright violations on Instagram or Threads](https://help.instagram.com/144663955711336/?helpref=related_articles)
 
@@ -2493,7 +2493,7 @@ Related articles
 
 * * *](https://help.instagram.com/364771763628260/?helpref=related_articles)
 
-[Report copyright infringement on Instagram or Threads
+[How to report copyright infringement on Instagram or Threads
 
 * * *](https://help.instagram.com/277982542336146/?helpref=related_articles)
 
@@ -2556,7 +2556,7 @@ Related articles
 
 [What happens when you submit a copyright report to Instagram or Threads](https://help.instagram.com/746718085394495/?helpref=related_articles)
 
-[Report copyright infringement on Instagram or Threads](https://help.instagram.com/277982542336146/?helpref=related_articles)
+[How to report copyright infringement on Instagram or Threads](https://help.instagram.com/277982542336146/?helpref=related_articles)
 
 Related articles
 
@@ -2576,7 +2576,7 @@ Related articles
 
 * * *](https://help.instagram.com/746718085394495/?helpref=related_articles)
 
-[Report copyright infringement on Instagram or Threads](https://help.instagram.com/277982542336146/?helpref=related_articles)
+[How to report copyright infringement on Instagram or Threads](https://help.instagram.com/277982542336146/?helpref=related_articles)
 
 Other ways to get help
 ----------------------

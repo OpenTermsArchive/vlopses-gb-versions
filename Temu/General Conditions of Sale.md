@@ -92,6 +92,7 @@ Help
 *   [Temu purchase protection](https://www.temu.com/uk/temu-purchase-protection.html)
 *   [Sitemap](https://www.temu.com/uk/sitemap.html)
 *   [Partner with Temu](https://www.temu.com/uk/partner-with-temu.html)
+*   [Accessibility](https://www.temu.com/uk/bgp_accessibility.html)
 *   [Temu's EPR Compliance](https://www.temu.com/uk/recycling.html)
 
 Start Selling to Millions of Buyers on Temu

@@ -750,9 +750,9 @@ Related articles
 
 [Repeated intellectual property infringement on Facebook](https://www.facebook.com/help/350712395302528/?helpref=related_articles)
 
-[How do I appeal the removal of content on Facebook for copyright reasons?](https://www.facebook.com/help/194353905193770/?helpref=related_articles)
-
 [What to do if Facebook didn't remove content you reported](https://www.facebook.com/help/134552198624586/?helpref=related_articles)
+
+[How do I appeal the removal of content on Facebook for copyright reasons?](https://www.facebook.com/help/194353905193770/?helpref=related_articles)
 
 [How to request a review of removed Facebook content](https://www.facebook.com/help/2090856331203011/?helpref=related_articles)
 
@@ -764,13 +764,13 @@ Related articles
 
 * * *](https://www.facebook.com/help/350712395302528/?helpref=related_articles)
 
-[How do I appeal the removal of content on Facebook for copyright reasons?
-
-* * *](https://www.facebook.com/help/194353905193770/?helpref=related_articles)
-
 [What to do if Facebook didn't remove content you reported
 
 * * *](https://www.facebook.com/help/134552198624586/?helpref=related_articles)
+
+[How do I appeal the removal of content on Facebook for copyright reasons?
+
+* * *](https://www.facebook.com/help/194353905193770/?helpref=related_articles)
 
 [How to request a review of removed Facebook content
 
@@ -1577,6 +1577,14 @@ What tools does Facebook provide to help me enforce my intellectual property rig
 
 Copy link
 
+How do I report intellectual property?
+
+What is Brand Rights Protection?
+
+How do I apply for Brand Rights Protection?
+
+I have a different question
+
 If you own a registered trademark, you may be eligible to use Brand Rights Protection. This tool allows you to identify trademark violations, counterfeit products and copyright infringement across many of our platforms. Learn more about [Brand Rights Protection](https://www.facebook.com/business/help/828925381043253?helpref=faq_content), including how to apply.
 
 Related articles
@@ -1617,6 +1625,13 @@ Related articles
 * * *](https://www.facebook.com/help/366763385900883/?helpref=related_articles)
 
 [Intellectual property](https://www.facebook.com/help/399224883474207/?helpref=related_articles)
+
+Other ways to get help
+----------------------
+
+Chat with Meta AI support assistant
+
+Resolve issues, make changes and get support in real time
 
 - - -
 
@@ -2202,9 +2217,9 @@ Related articles
 
 [How do I report copyright infringement on Facebook?](https://www.facebook.com/help/325058084212425/?helpref=related_articles)
 
-[Repeated intellectual property infringement on Facebook](https://www.facebook.com/help/350712395302528/?helpref=related_articles)
-
 [How do I appeal the removal of content on Facebook for copyright reasons?](https://www.facebook.com/help/194353905193770/?helpref=related_articles)
+
+[Repeated intellectual property infringement on Facebook](https://www.facebook.com/help/350712395302528/?helpref=related_articles)
 
 [What information you need to include in a copyright report to Meta](https://www.facebook.com/help/231463960277847/?helpref=related_articles)
 
@@ -2218,13 +2233,13 @@ Related articles
 
 * * *](https://www.facebook.com/help/325058084212425/?helpref=related_articles)
 
-[Repeated intellectual property infringement on Facebook
-
-* * *](https://www.facebook.com/help/350712395302528/?helpref=related_articles)
-
 [How do I appeal the removal of content on Facebook for copyright reasons?
 
 * * *](https://www.facebook.com/help/194353905193770/?helpref=related_articles)
+
+[Repeated intellectual property infringement on Facebook
+
+* * *](https://www.facebook.com/help/350712395302528/?helpref=related_articles)
 
 [What information you need to include in a copyright report to Meta](https://www.facebook.com/help/231463960277847/?helpref=related_articles)
 
@@ -2272,7 +2287,7 @@ Related articles
 
 [Ask to edit or remove a video that you were in as a minor (Utah only)](https://www.facebook.com/help/1030666849167835/?helpref=related_articles)
 
-[How to post or edit a video on your Facebook Page](https://www.facebook.com/help/569371393126980/?helpref=related_articles)
+[What to do if Facebook didn't remove content you reported](https://www.facebook.com/help/134552198624586/?helpref=related_articles)
 
 Related articles
 
@@ -2292,7 +2307,7 @@ Related articles
 
 * * *](https://www.facebook.com/help/1030666849167835/?helpref=related_articles)
 
-[How to post or edit a video on your Facebook Page](https://www.facebook.com/help/569371393126980/?helpref=related_articles)
+[What to do if Facebook didn't remove content you reported](https://www.facebook.com/help/134552198624586/?helpref=related_articles)
 
 Other ways to get help
 ----------------------
@@ -2374,9 +2389,9 @@ Related articles
 
 [Content that I posted on Facebook was removed because it was reported for intellectual property infringement. What are my next steps?](https://www.facebook.com/help/1900735080058381/?helpref=related_articles)
 
-[How to retract an intellectual property report on Facebook](https://www.facebook.com/help/1206218382801108/?helpref=related_articles)
-
 [How do I appeal the removal of content on Facebook for copyright reasons?](https://www.facebook.com/help/194353905193770/?helpref=related_articles)
+
+[How to retract an intellectual property report on Facebook](https://www.facebook.com/help/1206218382801108/?helpref=related_articles)
 
 Related articles
 
@@ -2392,11 +2407,11 @@ Related articles
 
 * * *](https://www.facebook.com/help/1900735080058381/?helpref=related_articles)
 
-[How to retract an intellectual property report on Facebook
+[How do I appeal the removal of content on Facebook for copyright reasons?
 
-* * *](https://www.facebook.com/help/1206218382801108/?helpref=related_articles)
+* * *](https://www.facebook.com/help/194353905193770/?helpref=related_articles)
 
-[How do I appeal the removal of content on Facebook for copyright reasons?](https://www.facebook.com/help/194353905193770/?helpref=related_articles)
+[How to retract an intellectual property report on Facebook](https://www.facebook.com/help/1206218382801108/?helpref=related_articles)
 
 Other ways to get help
 ----------------------
@@ -2515,7 +2530,7 @@ Related articles
 
 [How to retract an intellectual property report on Facebook](https://www.facebook.com/help/1206218382801108/?helpref=related_articles)
 
-[What information you need to include in a copyright report to Meta](https://www.facebook.com/help/231463960277847/?helpref=related_articles)
+[How do I appeal the removal of content on Facebook for copyright reasons?](https://www.facebook.com/help/194353905193770/?helpref=related_articles)
 
 Related articles
 
@@ -2535,7 +2550,7 @@ Related articles
 
 * * *](https://www.facebook.com/help/1206218382801108/?helpref=related_articles)
 
-[What information you need to include in a copyright report to Meta](https://www.facebook.com/help/231463960277847/?helpref=related_articles)
+[How do I appeal the removal of content on Facebook for copyright reasons?](https://www.facebook.com/help/194353905193770/?helpref=related_articles)
 
 Other ways to get help
 ----------------------

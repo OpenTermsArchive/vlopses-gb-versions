@@ -189,9 +189,9 @@ Related articles
 
 [Instagram partnership ad specifications for creators](https://help.instagram.com/1022082264667994/?helpref=related_articles)
 
-[Set audience restrictions for branded content on Instagram](https://help.instagram.com/521368460486230/?helpref=related_articles)
-
 [Get started with branded content on Instagram](https://help.instagram.com/1123581461537025/?helpref=related_articles)
+
+[Set audience restrictions for branded content on Instagram](https://help.instagram.com/521368460486230/?helpref=related_articles)
 
 [Create a branded content campaign for a brand on Instagram's creator marketplace](https://help.instagram.com/744025857252464/?helpref=related_articles)
 
@@ -207,13 +207,13 @@ Related articles
 
 * * *](https://help.instagram.com/1022082264667994/?helpref=related_articles)
 
-[Set audience restrictions for branded content on Instagram
-
-* * *](https://help.instagram.com/521368460486230/?helpref=related_articles)
-
 [Get started with branded content on Instagram
 
 * * *](https://help.instagram.com/1123581461537025/?helpref=related_articles)
+
+[Set audience restrictions for branded content on Instagram
+
+* * *](https://help.instagram.com/521368460486230/?helpref=related_articles)
 
 [Create a branded content campaign for a brand on Instagram's creator marketplace
 

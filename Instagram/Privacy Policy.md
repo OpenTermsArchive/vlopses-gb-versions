@@ -2071,7 +2071,7 @@ Information categories that we use (see "[What Information do we collect?](https
 
 [Information from partners, vendors and third parties](https://privacycenter.instagram.com/policy/?subpage=1.subpage.4-InformationFromPartnersVendors)
 
-      
+                                
 
 Accept cookies from Instagram on this browser?
 

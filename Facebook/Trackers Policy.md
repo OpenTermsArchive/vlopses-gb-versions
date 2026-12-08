@@ -1,4 +1,4 @@
-Cookies Policy
+Cookies policy
 ==============
 
 Explore the policy
@@ -21,7 +21,7 @@ What are cookies and what does this policy cover?
 
 Effective 12 December 2023 | [View printable version](https://mbasic.facebook.com/privacy/policies/cookies/printable/) | [See previous versions](https://mbasic.facebook.com/privacy/policies/cookies/?show_versions=1)
 
-Cookies are small pieces of text used to store information in web browsers. Cookies are used to store and receive identifiers and other information on computers, phones and other devices. Other technologies, including data that we store on your web browser or device, identifiers associated with your device and other software, are used for similar purposes. In this policy, we refer to all of these technologies as "cookies".
+Cookies are small pieces of text used to store information on web browsers. Cookies are used to store and receive identifiers and other information on computers, phones and other devices. Other technologies, including data that we store on your web browser or device, identifiers associated with your device and other software, are used for similar purposes. In this policy, we refer to all of these technologies as "cookies".
 
 We use cookies if you have a Facebook or Instagram account, use the [Meta Products](https://www.facebook.com/help/1561485474074139), including our website and apps, or visit other websites and apps that use the Meta Products (including the Like button). Cookies enable Meta to offer the Meta Products to you and to understand the information that we receive about you, including information about your use of other websites and apps, whether or not you are registered or logged in.
 

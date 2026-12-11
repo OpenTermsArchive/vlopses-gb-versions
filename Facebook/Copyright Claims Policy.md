@@ -847,9 +847,9 @@ Related articles
 
 [How to retract an intellectual property report on Facebook](https://www.facebook.com/help/1206218382801108/?helpref=related_articles)
 
-[How to avoid copyright infringement when you post on Facebook](https://www.facebook.com/help/308895412492789/?helpref=related_articles)
-
 [Content that I posted on Facebook was removed because it was reported for intellectual property infringement. What are my next steps?](https://www.facebook.com/help/1900735080058381/?helpref=related_articles)
+
+[How to avoid copyright infringement when you post on Facebook](https://www.facebook.com/help/308895412492789/?helpref=related_articles)
 
 [What to do if Facebook removed your content for IP infringement](https://www.facebook.com/help/365111110185763/?helpref=related_articles)
 
@@ -863,13 +863,13 @@ Related articles
 
 * * *](https://www.facebook.com/help/1206218382801108/?helpref=related_articles)
 
-[How to avoid copyright infringement when you post on Facebook
-
-* * *](https://www.facebook.com/help/308895412492789/?helpref=related_articles)
-
 [Content that I posted on Facebook was removed because it was reported for intellectual property infringement. What are my next steps?
 
 * * *](https://www.facebook.com/help/1900735080058381/?helpref=related_articles)
+
+[How to avoid copyright infringement when you post on Facebook
+
+* * *](https://www.facebook.com/help/308895412492789/?helpref=related_articles)
 
 [What to do if Facebook removed your content for IP infringement](https://www.facebook.com/help/365111110185763/?helpref=related_articles)
 
@@ -975,9 +975,9 @@ Related articles
 
 [What to do before you report IP infringement on Facebook](https://www.facebook.com/help/1703586166530507/?helpref=related_articles)
 
-[Report a Facebook profile or Page pretending to be you or someone else](https://www.facebook.com/help/174210519303259/?helpref=related_articles)
-
 [Report an advertisement for intellectual property infringement on Facebook](https://www.facebook.com/help/258317347704209/?helpref=related_articles)
+
+[Report a Facebook profile or Page pretending to be you or someone else](https://www.facebook.com/help/174210519303259/?helpref=related_articles)
 
 [How to retract an intellectual property report on Facebook](https://www.facebook.com/help/1206218382801108/?helpref=related_articles)
 
@@ -989,13 +989,13 @@ Related articles
 
 * * *](https://www.facebook.com/help/1703586166530507/?helpref=related_articles)
 
-[Report a Facebook profile or Page pretending to be you or someone else
-
-* * *](https://www.facebook.com/help/174210519303259/?helpref=related_articles)
-
 [Report an advertisement for intellectual property infringement on Facebook
 
 * * *](https://www.facebook.com/help/258317347704209/?helpref=related_articles)
+
+[Report a Facebook profile or Page pretending to be you or someone else
+
+* * *](https://www.facebook.com/help/174210519303259/?helpref=related_articles)
 
 [How to retract an intellectual property report on Facebook
 
@@ -1468,9 +1468,9 @@ Related articles
 
 [Report content on Facebook](https://www.facebook.com/help/1380418588640631/?helpref=related_articles)
 
-[What happens when you submit a copyright report to Meta](https://www.facebook.com/help/364993690187480/?helpref=related_articles)
+[Content that I posted on Facebook was removed because it was reported for intellectual property infringement. What are my next steps?](https://www.facebook.com/help/1900735080058381/?helpref=related_articles)
 
-[What to do before you report IP infringement on Facebook](https://www.facebook.com/help/1703586166530507/?helpref=related_articles)
+[What happens when you submit a copyright report to Meta](https://www.facebook.com/help/364993690187480/?helpref=related_articles)
 
 Related articles
 
@@ -1486,11 +1486,11 @@ Related articles
 
 * * *](https://www.facebook.com/help/1380418588640631/?helpref=related_articles)
 
-[What happens when you submit a copyright report to Meta
+[Content that I posted on Facebook was removed because it was reported for intellectual property infringement. What are my next steps?
 
-* * *](https://www.facebook.com/help/364993690187480/?helpref=related_articles)
+* * *](https://www.facebook.com/help/1900735080058381/?helpref=related_articles)
 
-[What to do before you report IP infringement on Facebook](https://www.facebook.com/help/1703586166530507/?helpref=related_articles)
+[What happens when you submit a copyright report to Meta](https://www.facebook.com/help/364993690187480/?helpref=related_articles)
 
 Other ways to get help
 ----------------------
@@ -1897,11 +1897,11 @@ Related articles
 
 [What are fair use and other exceptions to copyright?](https://www.facebook.com/help/337995452911154/?helpref=related_articles)
 
-[About how long copyright protection lasts](https://www.facebook.com/help/697921770376427/?helpref=related_articles)
-
 [What is copyright and what does it protect?](https://www.facebook.com/help/116772962146447/?helpref=related_articles)
 
 [What's the difference between copyright and trademark?](https://www.facebook.com/help/339026683156879/?helpref=related_articles)
+
+[Where can I learn more about copyright?](https://www.facebook.com/help/1796523567227660/?helpref=related_articles)
 
 Related articles
 
@@ -1913,15 +1913,15 @@ Related articles
 
 * * *](https://www.facebook.com/help/337995452911154/?helpref=related_articles)
 
-[About how long copyright protection lasts
-
-* * *](https://www.facebook.com/help/697921770376427/?helpref=related_articles)
-
 [What is copyright and what does it protect?
 
 * * *](https://www.facebook.com/help/116772962146447/?helpref=related_articles)
 
-[What's the difference between copyright and trademark?](https://www.facebook.com/help/339026683156879/?helpref=related_articles)
+[What's the difference between copyright and trademark?
+
+* * *](https://www.facebook.com/help/339026683156879/?helpref=related_articles)
+
+[Where can I learn more about copyright?](https://www.facebook.com/help/1796523567227660/?helpref=related_articles)
 
 Other ways to get help
 ----------------------
@@ -2285,9 +2285,9 @@ Related articles
 
 [Get a video of you taken down from Facebook](https://www.facebook.com/help/212578708772880/?helpref=related_articles)
 
-[How Facebook determines which videos are "For you"](https://www.facebook.com/help/1202019566532169/?helpref=related_articles)
-
 [Why a Facebook video may no longer be available](https://www.facebook.com/help/219494491817203/?helpref=related_articles)
+
+[How Facebook determines which videos are "For you"](https://www.facebook.com/help/1202019566532169/?helpref=related_articles)
 
 [Ask to edit or remove a video that you were in as a minor (Utah only)](https://www.facebook.com/help/1030666849167835/?helpref=related_articles)
 
@@ -2299,13 +2299,13 @@ Related articles
 
 * * *](https://www.facebook.com/help/212578708772880/?helpref=related_articles)
 
-[How Facebook determines which videos are "For you"
-
-* * *](https://www.facebook.com/help/1202019566532169/?helpref=related_articles)
-
 [Why a Facebook video may no longer be available
 
 * * *](https://www.facebook.com/help/219494491817203/?helpref=related_articles)
+
+[How Facebook determines which videos are "For you"
+
+* * *](https://www.facebook.com/help/1202019566532169/?helpref=related_articles)
 
 [Ask to edit or remove a video that you were in as a minor (Utah only)
 

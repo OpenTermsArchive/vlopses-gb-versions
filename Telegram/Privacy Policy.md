@@ -27,12 +27,12 @@ This Privacy Policy explains the following:
 *   [who your personal data may be shared with;](#8-who-your-personal-data-may-be-shared-with) and
 *   [your rights regarding your personal data.](#9-your-rights-regarding-the-personal-data-you-provide-to-us)
 
-#### [](#1-4-eea-representative)1.4. EEA Representative
+#### [](#1-4-uk-general-data-protection-regulation-gdpr-uk-representative)1.4. UK General Data Protection Regulation (GDPR) - UK Representative
 
-If you live in a country in the [European Economic Area](https://en.wikipedia.org/wiki/European_Economic_Area) (EEA), the Services are provided by Telegram, which for the purposes of applicable data protection legislation is the data controller responsible for your personal data when you use our Services. However, as Telegram is located outside the EEA, we have designated a third party, European Data Protection Office (EDPO), as our [representative](https://www.smartcertificate.com/SmartDiploma/?1%7cdcdb4dc8-0301-4ca5-8f78-a7e5e7bcb2c8%7c5401030e-5597-4d89-b771-a57460e2ecc3#/) pursuant to Article 27 of the GDPR. You can direct to EDPO any of your GDPR-related queries:
+If you live in the United Kingdom, the Services are provided by Telegram, which for the purposes of applicable data protection legislation is the data controller responsible for your personal data when you use our Services. However, as Telegram is located outside the UK, we have designated a third party, EDPO UK Ltd (EDPO UK), as our [representative](https://www.smartcertificate.com/SmartDiploma/?1%7c913c17ac-5e81-4090-98e7-a6813a46c392%7c8cdc2876-e7f9-4a52-8107-61a977e4ca16#/) pursuant to Article 27 of the UK GDPR. You can direct to EDPO UK your UK GDPR-related queries and/or complaints under section 164A of the Data Protection Act 2018 (DPA 2018) as amended by the Data Use and Access Act 2025 (DUAA).
 
-*   by using EDPO’s online request form at [](https://edpo.com/telegram-gdpr-data-request/)[https://edpo.com/telegram-gdpr-data-request/](https://edpo.com/telegram-gdpr-data-request/) or
-*   by writing to EDPO at Avenue Huart Hamoir 71, 1030 Brussels, Belgium.
+*   by using EDPO UK’s online request and complaint form: [](https://edpo.com/uk-gdpr-data-request/)[https://edpo.com/uk-gdpr-data-request/](https://edpo.com/uk-gdpr-data-request/)
+*   by writing to EDPO UK at Unit 33, Waterside, Schooner Court, 44-48 Wharf Road, London, N1 7UX, United Kingdom.
 
 ### [](#2-legal-ground-for-processing-your-personal-data)2\. Legal Ground for Processing Your Personal Data
 
@@ -342,13 +342,17 @@ We will review and may update this Privacy Policy from time to time. Any changes
 
 *   Updated [10.4](#10-4-account-self-destruction) to reflect the new default time period for Account Self-Destruction.
 
+**December 11, 2026**
+
+*   Updated 1.4 and 12 to update the details of Telegram’s UK representative for GDPR matters.
+
 Important changes made to this Privacy Policy will be notified to you via Telegram.
 
 ### [](#12-further-information)12\. Further Information
 
 If you have any questions please feel free to explore our [FAQ](https://telegram.org/faq) or contact Telegram's Volunteer Support in-app via _Settings > Ask a Question_.
 
-If you live in the EU and would like to submit a GDPR-related request, please [see here](#1-4-eea-representative).
+If you live in the UK and would like to submit a GDPR-related request, please [see here](#1-4-eea-representative).
 
 Telegram is an open source project. You can find more information on our:
 

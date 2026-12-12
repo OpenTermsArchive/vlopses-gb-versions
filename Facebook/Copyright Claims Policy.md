@@ -1443,16 +1443,6 @@ How to retract an intellectual property report on Facebook
 
 Copy link
 
-Retract intellectual property report
-
-Restore reported content
-
-I reported content by mistake
-
-What happens after retraction?
-
-I have a different question
-
 If you submitted an intellectual property report, but then reached an agreement with the person who posted the content, or if you reported content by mistake, you can withdraw your intellectual property report.
 
 The best way to do this is to complete the retraction form provided to you in the email that you received when you filed your report. Alternatively, you can submit the [Intellectual Property Retraction Form](https://www.facebook.com/help/contact/237593160842825).

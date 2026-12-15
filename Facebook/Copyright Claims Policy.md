@@ -2358,16 +2358,6 @@ Facebook Lite App Help
 
 More
 
-Appeal copyright removal
-
-File DMCA counter-notification
-
-Contact the rights owner
-
-Who reported my content?
-
-I have a different question
-
 When we receive a report from a rights owner claiming that content you posted on Facebook infringes their intellectual property rights, we may need to promptly remove that content from Facebook without contacting you first.
 
 Who is notified when Facebook removes content after an intellectual property report

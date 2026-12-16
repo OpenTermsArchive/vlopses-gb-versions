@@ -14,16 +14,6 @@ Intellectual property
 
 Copy link
 
-What is Facebook copyright?
-
-What is Facebook trademark?
-
-How do I report copyright violations?
-
-How do I report trademark violations?
-
-I have a different question
-
 Facebook is committed to helping people and organisations protect their intellectual property rights. The Facebook [Terms of Service](https://www.facebook.com/legal/terms) do not allow posting content that violates someone else's intellectual property rights, including copyright and trademark.
 
 Copyright
@@ -890,11 +880,13 @@ How to report trademark infringement on Facebook
 
 Copy link
 
-How do I report trademark infringement?
+Report trademark infringement
 
-What happens after I report trademark infringement?
+Who can report trademark infringement?
 
-What are the legal consequences?
+What information is shared?
+
+I can't use the form
 
 I have a different question
 
@@ -1806,11 +1798,13 @@ How do you know if you own the copyright in a work
 
 Copy link
 
-What is copyright ownership?
+Do I own this copyright?
 
-What is an original work?
+Copyright for employee work
 
-What if I appear in a photo?
+Copyright for photos
+
+Who owns a video copyright?
 
 I have a different question
 

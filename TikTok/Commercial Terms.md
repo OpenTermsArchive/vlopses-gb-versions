@@ -1,12 +1,7 @@
-1.  Advertisers /
-2.  Policies and security /
-3.  Advertising Policies /
-4.  Advertising policies /
-
 Ad Serving Policy
 =================
 
-Last updated: October 2024
+Last updated: ottobre 2024
 
 TikTok may, at its’ sole discretion, update this Ad Serving Policy from time to time. We will provide notice of any material changes to this Policy, and any changes to this Policy will not apply retroactively. If you do not agree to be bound by the changes, you shall immediately cease related advertising activities. You further agree that if you continue to use and/or access the services after being notified of such changes to the Policy, such use and/or access shall constitute acceptance of–and agreement to–such changes.
 
@@ -152,8 +147,6 @@ Where ads are placed in Australia and/or New Zealand, the following terms will a
   
 
 ![](https://sf16-website-login.neutral.ttwstatic.com/obj/tiktok_web_login_static/tt4b_help_center/img/feedback-icon.be0e957.svg)
-
-\*Was the information helpful?
 
 - - -
 

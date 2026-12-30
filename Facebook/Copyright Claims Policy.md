@@ -2193,11 +2193,11 @@ Copy link
 
 What is copyright infringement?
 
-What is Facebook copyright policy?
+How do Facebook copyright rules work?
 
-What is fair use on Facebook?
+What is fair use?
 
-How do I report copyright infringement?
+My content was reported
 
 I have a different question
 

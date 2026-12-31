@@ -211,6 +211,8 @@ We rely on legitimate interests when we use your information to:
 *   **Legitimate Interest relied upon**: To enable users to quickly and efficiently find and connect with other users and to help advertisers connect with users where there are opportunities for collaboration.
 *   **Information used**: [Information You Provide](#info-you-provide), [Automatically Collected Information](#auto-collect-info), and [Information From Other Sources](#info-from-other).
 
+_We’re changing how we show ads to UK users. By 30 June 2027, you'll be asked to choose how you want to experience TikTok: continue using it for_ **_[free with ads](https://www.tiktok.com/support/faq_detail?category=web_monetization&id=7619982474298268167)_**_, or subscribe to a_ **_[paid ad-free version](https://www.tiktok.com/support/faq_detail?category=web_monetization&id=7618938517561022994)_**_. To learn more about your choices, see_ **_[How we show ads on TikTok in the UK](https://www.tiktok.com/support/faq_detail?category=web_monetization&id=7631929439676455442)_**_. This section applies to users in the UK who have not yet made a choice about their ads experience._
+
 **Provide all users with generic advertising**. We show all users generic ads, including those who have chosen not to receive personalised ads.
 
 *   **Legitimate Interest relied upon**: We show generic ads to keep the Platform free of charge. We use limited information, such as your country or language, to make sure you see ads in a language you understand and advertisers can reach the right general audience. Click [here](https://www.tiktok.com/privacy/ads-and-your-data/) to learn more.
@@ -284,6 +286,14 @@ You also have the right to port information you have provided to us that we use 
 
 **Personalised advertising**.
 
+_This section of the Privacy Policy applies to you from 30 June 2027 or when you make a choice about ads._
+
+*   If you choose to use TikTok for free with ads, depending on your **ad settings**, we will use information that we hold about you to personalise the ads you and other users see on and off the Platform via the TikTok Ad Network, including through use of cookies and similar technologies to personalise the ads you see and measure their performance.
+*   For more information about how we personalise ads and your controls, see **[Ads and your data](https://www.tiktok.com/support/faq_detail?category=web_monetization&id=7635022165586221586)**. For more information about the TikTok Ad Network, see the **[TikTok Ad Network Privacy Policy](https://www.tiktok.com/legal/tiktok-ad-network-privacy-policy)**.
+*   **Information used**: [Information You Provide](#info-you-provide), [Automatically Collected Information](#auto-collect-info), and [Information From Other Sources](#info-from-other) for this purpose.
+
+_This section of the Privacy Policy applies to users in the UK who have not yet made a choice about their ads experience._
+
 *   With your consent, we serve you personalised ads on the Platform based on your activity on and off the Platform. Click [here](https://www.tiktok.com/privacy/ads-and-your-data/) to learn more. Also, with your consent and in regions where it is available, we use certain information associated with your TikTok user account to personalise ads served via our advertising network. For more information see the [TikTok Ad Network Privacy Policy](https://www.tiktok.com/legal/tiktok-ad-network-privacy-policy). You can withdraw your consent for personalised ads related settings by following these [instructions](https://support.tiktok.com/account-and-privacy/personalized-ads-and-data/personalization-and-data).
 *   **Information used**: [Information You Provide](#info-you-provide), [Automatically Collected Information](#auto-collect-info), and [Information From Other Sources](#info-from-other) for this purpose.
 
@@ -330,11 +340,7 @@ You're in control of your information. TikTok gives you a variety of ways to man
 
 **Restrict the processing of your information**. You can ask us to restrict the processing of your information where you're challenging its accuracy, where it has been unlawfully processed but you oppose its deletion, where you need it retained for a legal claim, or where you've objected to processing and are awaiting the outcome.
 
-To exercise any of the above rights, please contact us through our [webform](https://www.tiktok.com/legal/report/privacy). We may need to verify your identity first. If you're not satisfied with our response, you can contact us or lodge a complaint with the Irish Data Protection Commission or your local supervisory authority. TikTok Ireland will be responsible for responding to your request within the relevant periods provided by law. If necessary to resolve your request, TikTok Ireland will liaise with TikTok UK.
-
-**Your choice regarding the use of information across different services.**
-
-_If you are a user in the EU, we offer you the choice of whether to combine and cross-use your TikTok activity data with our affiliated services, like TikTok Shop, where legally required. [Learn more](https://www.tiktok.com/legal/tiktok-shop-dma)_.
+To exercise any of the above rights, please contact us through our [webform](https://www.tiktok.com/legal/report/privacy). We may need to verify your identity first. If you're not satisfied with our response, you can contact us or lodge a complaint with the with the Information Commissioner’s Office. TikTok Ireland will be responsible for responding to your request within the relevant periods provided by law. If necessary to resolve your request, TikTok Ireland will liaise with TikTok UK.
 
 **Data Security & Retention**
 -----------------------------
@@ -539,6 +545,12 @@ In addition, we assign age-range and gender information associated with your dev
 *   Whether your TikTok Account is associated with an under 18 or 18+ age status, as well as information about your privacy choices and information which helps us respond to rights requests.
 *   General location information from your TikTok Account.
 
+*   Where you are a TikTok User, where permitted, we will also access and use certain additional information associated with your TikTok Account in connection with TTAN (“**Shared Data**”):
+
+*   Inferred information associated with your TikTok Account, including inferred age-range, gender and interests.
+*   Usage information, including how you interact with ads shown in your TikTok Account (e.g. clicks and views).
+*   Information from advertisers and measurement partners (including via our [TikTok Advertiser Tools](https://ads.tiktok.com/help/article/tiktok-advertiser-tools-and-related-terms?redirected=1)) about you and the actions you have taken on advertiser websites and apps connected with TikTok, including the pages you visit, whether you download and install an app, the products or services you purchased and other events.
+
 **How We Use Your Information**
 -------------------------------
 
@@ -564,7 +576,7 @@ We share [Information You Provide](#info), [Information From Other Sources](#inf
 
 ### **Partners and Publishers**
 
-**Advertisers.** We provide advertisers with information about the performance of their ads on Publisher Apps, including reports that help them measure their effectiveness and understand their audience. These reports contain aggregate information created from [Information From Other Sources](#info-from).
+**Advertisers.** We provide advertisers with information about the performance of their ads on Publisher Apps, including reports that help them measure their effectiveness and understand their audience. These reports contain aggregate information created from [Information From Other Sources](#info-from) and [Shared Data](#shared-data).
 
 **Measurement Partners.** We share [Information From Other Sources](#info-from) with third party measurement providers who create aggregate reports that help us measure advertising served on Publisher Apps and help our advertisers and Publishers understand their performance and their audience.
 
@@ -636,7 +648,7 @@ We use your information where this is necessary to achieve legitimate interests 
 
 *   We help advertisers and Publishers measure the performance and distribution of ads served on Publisher Apps. We help advertisers understand the characteristics of audiences who interact with ads on Publisher Apps.
 *   Legitimate Interest relied upon: To enable advertisers to view and understand how their ads performed and the audience that viewed or interacted with their ads and effectively allocate ad budgets. This is so that they can make informed decisions (such as what kinds of ad campaigns they may want to run and the type of audience they want to reach). In addition, to enable Publishers to understand how their ad space is performing.
-*   Information used: [Information From Other Sources](#info-from).
+*   Information used: [Information From Other Sources](#info-from) and [Shared Data](#shared-data).
 
 **Ensure the security of TTAN, detect and prevent fraud, and to fix errors**
 
@@ -673,6 +685,10 @@ We rely on your consent to access or use your information for specific purposes.
 *   To personalise ads and enable advertisers to serve you with personalised ads on Publisher Apps.
 *   Information used: [Information From Other Sources](#info-from).
 
+**TikTok Users: Where you have consented through your TikTok Account, we will also use [Shared Data](#shared-data) to personalise ads that you see on Publisher Apps.**
+
+*   Information used: [Shared Data](#shared-data).
+
 **To limit the number of times an ad is shown to you and sequence the order in which ads are shown to you**
 
 *   To limit the number of times an ad is shown to you and sequence the order in which ads are shown to you.
@@ -681,7 +697,7 @@ We rely on your consent to access or use your information for specific purposes.
 **To develop and improve our services**
 
 *   To understand how people interact with ads, including those served on Publisher Apps, to develop, test and make improvements to our services, including to develop and improve our technology, such as ad delivery, machine learning models and algorithms.
-*   Information used: [Information You Provide](#info), [Information From Other Sources](#info-from).
+*   Information used: [Information You Provide](#info), [Information From Other Sources](#info-from) and [Shared Data](#shared-data).
 
 **Your rights:** Whenever we use your information based on your consent, you can withdraw your consent at any time. However, your withdrawal of consent will not affect the lawfulness of processing your information based on your consent prior to your withdrawal of consent. You can withdraw your consent as described in more detail in the “[Your Rights and Choices](#your-rights)” section below.
 
